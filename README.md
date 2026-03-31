@@ -162,15 +162,14 @@ const asad = {
 <div align="center">
 
 ### 💬 Let's Connect & Build Together!
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-asad-jaman)
 [![Portfolio](https://img.shields.io/badge/View_Portfolio-2563eb?style=for-the-badge&logo=netlify&logoColor=white)](https://asadjamanportfolio.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-asad-jaman)
 [![Email](https://img.shields.io/badge/Send_Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asadtushar0079@gmail.com)
 
 <br/>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:60a5fa,50:2563eb,100:1e40af&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=ffffff&animation=twinkling&fontAlignY=65)
 
-**© 2026 MD Asad Jaman — Dhaka, Bangladesh 🇧🇩**
+
 
 </div>
