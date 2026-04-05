@@ -10,7 +10,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/md-asad-jaman)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=netlify&logoColor=white)](https://asadjamanportfolio.netlify.app)
 [![Gmail](https://img.shields.io/badge/Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asadtushar0079@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ASAD201239)
@@ -127,13 +127,7 @@ const asad = {
 
 ---
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=ASAD201239&theme=flat&no-frame=true&margin-w=6&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
 
 ---
 
@@ -153,11 +147,7 @@ const asad = {
 
 ---
 
-## 📈 Contribution Graph
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ASAD201239&bg_color=EFF6FF&color=1D4ED8&line=2563EB&point=1E40AF&area=true&area_color=BFDBFE&hide_border=true&custom_title=Asad's%20Contribution%20Timeline&title_color=1D4ED8)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
----
 
 <div align="center">
 
